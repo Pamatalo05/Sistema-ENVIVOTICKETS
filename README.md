@@ -19,12 +19,12 @@ EnVivoTickets es una plataforma web diseñada para gestionar eventos, registrar 
 
 | Tecnología / Herramienta | Descripción | Uso en el proyecto |
 |--------------------------|------------|------------------|
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) Java | Lenguaje de programación principal | Desarrollo de la lógica de negocio y objetos |
-| ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white) JUnit | Framework de pruebas unitarias | Validación de métodos y clases |
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) HTML | Interfaz web | Creación de páginas y elementos del front-end |
-| ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) Git | Control de versiones | Seguimiento de cambios en el proyecto |
-| ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) GitHub | Gestión de repositorios remotos | Coordinación y colaboración en grupo |
-| ![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-000000?style=for-the-badge&logo=github&logoColor=white) GitHub Desktop | Gestión visual de repositorios | Manejo de commits y sincronización con GitHub |
+| ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)| Lenguaje de programación principal | Desarrollo de la lógica de negocio y objetos |
+| ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)| Framework de pruebas unitarias | Validación de métodos y clases |
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)| Interfaz web | Creación de páginas y elementos del front-end |
+| ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)| Control de versiones | Seguimiento de cambios en el proyecto |
+| ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)| Gestión de repositorios remotos | Coordinación y colaboración en grupo |
+| ![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-000000?style=for-the-badge&logo=github&logoColor=white)| Gestión visual de repositorios | Manejo de commits y sincronización con GitHub |
 
 ---
 
